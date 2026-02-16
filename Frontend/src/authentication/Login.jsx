@@ -9,8 +9,7 @@ export default function Login() {
 
   const handleSubmit = (e) => {
     e.preventDefault()
-    alert(`Logging in with ${email}`)
-    // TODO: Add real authentication logic
+    
   }
 
   return (

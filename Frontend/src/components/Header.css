@@ -27,6 +27,14 @@
   letter-spacing: -1px;
 }
 
+.logo h5{
+ font-family: cursive;
+ margin-left: 4%;
+ /* border: 2px solid red; */
+ margin: 0 auto;
+ text-align: right;
+}
+
 .nav {
   display: flex;
   gap: 30px;

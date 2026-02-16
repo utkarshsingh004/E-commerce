@@ -13,7 +13,8 @@ const Header = ({ cartItemsCount, onCartClick }) => {
       <div className="container">
         <div className="header-content">
           <div className="logo">
-            <h1>Danzyyy...</h1>
+            <h1>DANZY</h1>
+            <h5>Men<sup>'</sup>s Wear</h5>
           </div>
 
           <nav className={`nav ${isMobileMenuOpen ? "nav-open" : ""}`}>
